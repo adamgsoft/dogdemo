@@ -1,0 +1,12 @@
+BEZDOMNIAKI – demo PWA
+
+1. HOSTING (wymagany HTTPS – PWA nie działa z pliku ani przez http):
+   Najprościej: https://app.netlify.com/drop -> przeciągnij cały folder "bezdomniaki".
+   Alternatywnie: GitHub Pages, Vercel, Cloudflare Pages – wrzuć pliki do katalogu głównego.
+
+2. KOD QR: wygeneruj QR z otrzymanym adresem (np. https://twoja-nazwa.netlify.app/).
+   W Chrome na komputerze: otwórz stronę -> ikona udostępniania w pasku adresu -> "Utwórz kod QR".
+
+3. NA TELEFONIE: skan QR -> strona z logo -> "Dodaj do ekranu głównego"
+   (Android: przycisk lub menu ⋮; iPhone: Udostępnij -> Do ekranu początkowego).
+   Ikona "Bezdomniaki" na pulpicie otwiera od razu profil na Facebooku.
